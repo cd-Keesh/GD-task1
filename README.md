@@ -58,6 +58,7 @@ I set the training loop to stop at 99% training accuracy or 1,000 epochs, whiche
 I reset the weights and bias to zero for each run and disabled early stopping. All three runs used the same training data and exactly 1,000 updates.
 
 | Learning rate | Loss at epoch 100 | Loss at epoch 1,000 | Training accuracy |
+|---------------|-------------------|---------------------|-------------------|
 | 0.001         |           0.67528 |             0.55801 |            86.73% |
 | 0.1           |           0.27038 |             0.06867 |            98.79% |
 | 10.0          |           0.02543 |             0.01598 |            99.35% |
