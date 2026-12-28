@@ -1,11 +1,11 @@
-#GDG AI/ML Induction - Task 1
+# GDG AI/ML Induction - Task 1
 
-##Objective:
+## Objective:
 
 Implementation of binary classification model from scratch using Numpy to distinguish between genuine and counterfeit banknotes.
 The model uses forward propogation with initialized weights and bias then moves on to determine loss via binary cross entropy loss function and then uses gradient descent to determine optimal weights and bias to minimize binary cross-entropy loss.
 
-##Dataset:
+## Dataset:
 
 UCI Banknote Authentication Dataset
 - Total samples: 1,372
@@ -17,13 +17,13 @@ UCI Banknote Authentication Dataset
 Input features - 4 variables => x1,x2,x3,x4
 Source: https://archive.ics.uci.edu/dataset/267/banknote+authentication
 
-##Libraries Used:
+## Libraries Used:
 
 -Numpy => Mathematical operations and model implementation
 -Matplotlib => Data visualization
 -Sckit-learn => Train-test splitting only
 
-##Implementation:
+## Implementation:
 -Load data and remove duplicantes
 -Split data by 80/20 for training and testing
 -standaradize features using standard deviation
@@ -41,7 +41,7 @@ Source: https://archive.ics.uci.edu/dataset/267/banknote+authentication
 ### Binary Cross-Entropy Loss => (-1/n) sum[(y[i]*log(y_hat[i]) + (1-y[i])log(1-y_hat[i])] from i=1 to n
 ### Gradient Descent => W = W-alpha(delW) && b = b-alpha(delB)  *Alpha = learning rate
 
-##Results:
+## Results:
 I set the training loop to stop at 99% training accuracy or 1,000 epochs, whichever came first. At a learning rate of 0.1, the model reached the epoch limit.
 | Parameter              |   Value  |
 |------------------------|----------|
@@ -53,7 +53,7 @@ I set the training loop to stop at 99% training accuracy or 1,000 epochs, whiche
 | Correct Predictions    |    269   |
 | Incorrect Predictions  |     1    |
 
-###Learning Rate Results:
+### Learning Rate Results:
 
 I reset the weights and bias to zero for each run and disabled early stopping. All three runs used the same training data and exactly 1,000 updates.
 
@@ -76,7 +76,7 @@ ChatGPT was used to understand mathematical concepts, derive formulas and assist
 Under the code, ChatGPT was used to build graphs using matplotlib and document everything.
 I also took help in writing repitative code such as writing shape of every matrices.
 
-##Author:
+## Author:
 Keshav Sharma
 B.tech CSE'30
 NIT CALICUT
